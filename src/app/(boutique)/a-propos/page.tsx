@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/a-propos' },
 }
 
-const MISE_A_JOUR = '21 novembre 2026'
+const MISE_A_JOUR = '28 décembre 2026'
 
 /**
  * Qui sommes-nous.
@@ -103,6 +103,13 @@ export default async function Page() {
           {identity.name} est une marque de <strong>{legal.companyName ?? identity.name}</strong>,
           société française spécialisée dans les pièces automobiles
           {legal.address ? <>, dont le siège est au {legal.address}</> : null}.
+        </p>
+        <p>
+          Elle édite aussi{' '}
+          <a href="https://pistocar.fr/" className="underline underline-offset-2">
+            Pistocar
+          </a>
+          , un site pour chercher une voiture d’occasion en France et dans le reste de l’Europe.
         </p>
         <p className="text-[12px] text-muted-strong">
           {[legal.legalForm, legal.siret ? `SIRET ${legal.siret}` : null, legal.rcs, legal.vatNumber ? `TVA ${legal.vatNumber}` : null]
